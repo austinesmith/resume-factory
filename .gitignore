@@ -13,6 +13,7 @@ out/
 .springBeans
 .sts4-cache
 bin/
+!packages/resume-cdk/bin/
 !**/src/main/**/bin/
 !**/src/test/**/bin/
 

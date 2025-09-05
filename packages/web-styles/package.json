@@ -2,17 +2,22 @@
   "name": "@austin/web-styles",
   "private": true,
   "version": "0.1.0",
-  "description": "Shared Tailwind config and CSS tokens",
+  "files": ["dist", "tailwind-preset.cjs"],
   "exports": {
-    ".": "./src/index.css",
-    "./tailwind-config": "./tailwind.config.cjs"
+    ".": "./dist/resume-app-styles.css",
+    "./tailwind-preset": "./tailwind-preset.cjs"
   },
-  "files": [
-    "src",
-    "tailwind.config.cjs"
-  ],
+  "style": "dist/resume-app-styles.css",
   "scripts": {
-    "build": "echo 'styles: nothing to build' ",
-    "test": "echo 'styles: no tests' "
+    "build": "mkdir -p dist && postcss src/resume-styles.css -o dist/resume-styles.css",
+    "watch": "postcss src/resume-app-styles.css -o dist/resume-app-styles.css -w"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.41",
+    "postcss-cli": "^11.0.0",
+    "postcss-import": "^16.1.0",
+    "postcss-nesting": "^12.1.0",
+    "tailwindcss": "^3.4.10"
   }
 }

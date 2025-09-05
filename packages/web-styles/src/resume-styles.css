@@ -1,0 +1,15 @@
+/* Tailwind layers (optional) */
+@import "../../../node_modules/tailwindcss/base.css";
+@import "../../../node_modules/tailwindcss/components.css";
+@import "../../../node_modules/tailwindcss/utilities.css";
+
+/* Import a component using a bare module specifier */
+@import "./components/buttons.css";
+
+/* Print styles demo */
+@import "./print.css";
+
+/* Local test class */
+.test-box {
+    @apply bg-blue-500 text-white font-bold p-4 rounded-lg;
+}
