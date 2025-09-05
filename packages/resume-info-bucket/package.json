@@ -1,5 +1,5 @@
 {
-  "name": "@austin/web-app-data",
+  "name": "@austin/resume-info-bucket",
   "private": true,
   "version": "0.1.0",
   "description": "Canonical resume JSON + types",

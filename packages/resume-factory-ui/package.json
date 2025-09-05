@@ -1,5 +1,5 @@
 {
-  "name": "@austin/resume-app-vue",
+  "name": "@austin/resume-factory-ui",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -14,7 +14,7 @@
     "format": "prettier --write src/"
   },
   "dependencies": {
-    "@austin/web-app-data": "0.1.0",
+    "@austin/resume-info-bucket": "0.1.0",
     "@austin/web-styles": "0.1.0",
     "vue": "^3.5.18",
     "vue-router": "^4.5.1"

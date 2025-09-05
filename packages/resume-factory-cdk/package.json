@@ -1,5 +1,5 @@
 {
-  "name": "@austin/resume-cdk",
+  "name": "@austin/resume-factory-cdk",
   "private": true,
   "version": "0.1.0",
   "description": "CDK stack for S3/CloudFront hosting of resume site",
