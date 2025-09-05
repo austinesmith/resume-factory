@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/lerna/lerna/main/packages/lerna/schemas/lerna-schema.json",
+  "version": "independent",
+  "npmClient": "yarn",
+  "stream": true,
+  "command": {
+    "run": {
+      "stream": true
+    },
+    "version": {
+      "allowBranch": "main",
+      "conventionalCommits": true,
+      "changelogPreset": "conventionalcommits",
+      "message": "chore(release): publish"
+    },
+    "publish": {
+      "registry": "https://registry.npmjs.org/"
+    }
+  },
+{
+  "npmClient": "yarn",
+  "packages": [
+    "packages/*"
+  ],
+  "version": "independent"
+}
+}

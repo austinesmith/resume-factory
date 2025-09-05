@@ -1,0 +1,28 @@
+{
+  "name": "resume",
+  "version": "1.0.0",
+  "author": "Austin Smith",
+  "description": "fun way to publish a resume",
+  "license": "MIT",
+  "private": "true",
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.0.0 <23.0.0"
+  },
+  "scripts": {
+    "dev": "yarn workspace @austin/web-resume-ui dev",
+    "build": "lerna run build --stream",
+    "test": "lerna run test --stream",
+    "lint": "lerna run lint --stream",
+    "deploy": "yarn workspace @austin/web-resume-cdk deploy",
+    "clean": "lerna run clean --stream && rimraf node_modules && rimraf **/node_modules",
+    "workspace_info": "yarn workspace info"
+  },
+  "devDependencies": {
+    "lerna": "^8.1.0",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.5.0"
+  }
+}

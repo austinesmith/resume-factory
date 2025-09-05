@@ -1,0 +1,22 @@
+{
+  "name": "@austin/web-resume-cdk",
+  "private": true,
+  "version": "0.1.0",
+  "description": "CDK stack for S3/CloudFront hosting of resume site",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "deploy": "cdk deploy --require-approval never",
+    "synth": "cdk synth",
+    "clean": "rimraf cdk.out dist"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.151.0",
+    "constructs": "^10.3.0",
+    "source-map-support": "^0.5.21"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "aws-cdk": "^2.151.0",
+    "rimraf": "^6.0.1"
+  }
+}

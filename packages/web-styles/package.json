@@ -1,0 +1,18 @@
+{
+  "name": "@austin/styles",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Shared Tailwind config and CSS tokens",
+  "exports": {
+    ".": "./src/index.css",
+    "./tailwind-config": "./tailwind.config.cjs"
+  },
+  "files": [
+    "src",
+    "tailwind.config.cjs"
+  ],
+  "scripts": {
+    "build": "echo 'styles: nothing to build' ",
+    "test": "echo 'styles: no tests' "
+  }
+}

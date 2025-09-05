@@ -1,0 +1,66 @@
+name: build-and-deploy
+on:
+  push:
+    branches: [ main ]
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enable Corepack (Yarn)
+        run: corepack enable
+
+      - name: Use Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install deps
+        run: yarn install --immutable
+
+      - name: Build all
+        run: yarn build
+
+      - name: Test all
+        run: yarn test
+
+      - name: Export PDF (Puppeteer)
+        run: |
+          yarn workspace @austin/web-resume-ui build
+          node -e "
+            const puppeteer = require('puppeteer');
+            (async () => {
+              const b = await puppeteer.launch({ args: ['--no-sandbox'] });
+              const p = await b.newPage();
+              const path = process.cwd() + '/packages/web-resume-ui/dist/index.html';
+              await p.goto('file://' + path, { waitUntil: 'networkidle0' });
+              await p.pdf({ path: 'resume.pdf', printBackground: true, format: 'Letter', margin: { top:'0.5in', right:'0.5in', bottom:'0.5in', left:'0.5in' } });
+              await b.close();
+            })();
+          "
+
+      - name: Configure AWS (OIDC)
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
+          aws-region: us-east-1
+
+      - name: Deploy CDK
+        working-directory: packages/web-resume-cdk
+        run: |
+          yarn install --immutable
+          npx cdk bootstrap || true
+          yarn deploy
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: resume-artifacts
+          path: |
+            packages/web-resume-ui/dist/**
+            resume.pdf
