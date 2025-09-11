@@ -44,11 +44,12 @@ class VueAppStack extends cdk.Stack {
         const websiteBucket = new s3.Bucket(this, 'ResumeFactory', {
             // websitesIndexDocument: 'index.html',
             // websiteErrorDocument: 'index.html',
+            blockPublicAccess: s3.BlockPublicAccess.BLOCK_ACLS_ONLY,
             publicReadAccess: true,
             removalPolicy: cdk.RemovalPolicy.DESTROY
         });
         new s3deploy.BucketDeployment(this, 'DeployWebsite', {
-            sources: [s3deploy.Source.asset(path.join(__dirname, '../../resume-factory-ui/dist'))], // Adjust path to your Vue.js build output
+            sources: [s3deploy.Source.asset(path.join(__dirname, '../resume-factory-ui/dist'))], // Adjust path to your Vue.js build output
             destinationBucket: websiteBucket,
             cacheControl: [s3deploy.CacheControl.fromString('max-age=31536000,public,immutable')],
         });

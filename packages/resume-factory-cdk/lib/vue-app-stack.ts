@@ -10,6 +10,7 @@ export class VueAppStack extends cdk.Stack {
         const websiteBucket = new s3.Bucket(this, 'ResumeFactory', {
             // websitesIndexDocument: 'index.html',
             // websiteErrorDocument: 'index.html',
+            blockPublicAccess: s3.BlockPublicAccess.BLOCK_ACLS_ONLY,
             publicReadAccess: true,
             removalPolicy: cdk.RemovalPolicy.DESTROY
         });

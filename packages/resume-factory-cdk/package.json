@@ -5,18 +5,23 @@
   "description": "CDK stack for S3/CloudFront hosting of resume site",
   "scripts": {
     "build": "tsc -p tsconfig.json",
+    "test": "jest -u",
     "deploy": "cdk deploy --require-approval never",
     "synth": "cdk synth",
     "clean": "rimraf cdk.out dist"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.151.0",
     "constructs": "^10.3.0",
     "source-map-support": "^0.5.21"
   },
   "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.3.1",
     "aws-cdk": "^2.151.0",
+    "aws-cdk-lib": "^2.214.0",
+    "jest": "^30.1.3",
     "rimraf": "^6.0.1",
+    "ts-jest": "^29.4.1",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.2"
   }
