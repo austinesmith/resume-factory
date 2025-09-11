@@ -7,18 +7,16 @@ export class VueAppStack extends cdk.Stack {
     constructor(scope: cdk.App, id: string, props?: cdk.StackProps) {
         super(scope, id, props);
 
-        const websiteBucket = new s3.Bucket(this, 'WebsiteBucket', {
-            websiteIndexDocument: 'index.html',
-            websiteErrorDocument: 'index.html',
-            publicReadAccess: true, // For public access to your website
-            removalPolicy: cdk.RemovalPolicy.DESTROY, // For easy cleanup during development
+        const websiteBucket = new s3.Bucket(this, 'ResumeFactory', {
+            // websitesIndexDocument: 'index.html',
+            // websiteErrorDocument: 'index.html',
+            publicReadAccess: true,
+            removalPolicy: cdk.RemovalPolicy.DESTROY
         });
 
-        // Deploy the built Vue.js app to the S3 bucket
         new s3deploy.BucketDeployment(this, 'DeployWebsite', {
             sources: [s3deploy.Source.asset(path.join(__dirname, '../../resume-factory-ui/dist'))], // Adjust path to your Vue.js build output
             destinationBucket: websiteBucket,
-            // Optional: Add cache control headers
             cacheControl: [s3deploy.CacheControl.fromString('max-age=31536000,public,immutable')],
         });
 
