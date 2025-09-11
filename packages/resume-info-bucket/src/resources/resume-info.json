@@ -1,0 +1,108 @@
+{
+  "meta": { "version": "1.0.0", "lastUpdated": "2025-09-10T20:15:00Z" },
+  "profile": {
+    "basics": {
+      "name": "Austin Smith",
+      "headline": "Software Engineer • Cloud & AI",
+      "location": "Omaha, NE",
+      "summary": "AWS-certified engineer building scalable, event-driven systems and applying AI to real-world problems.",
+      "contacts": [
+        { "type": "email", "value": "austin@example.com" },
+        { "type": "github", "label": "austrodamus", "value": "https://github.com/austrodamus" },
+        { "type": "linkedin", "value": "https://www.linkedin.com/in/austin-smith" }
+      ]
+    },
+    "skills": [
+      { "id": "sk1", "name": "Python", "level": "expert", "keywords": ["automation","APIs"], "tags": ["core"], "priority": 9, "visible": true },
+      { "id": "sk2", "name": "AWS", "level": "advanced", "keywords": ["Lambda","SQS","S3"], "tags": ["cloud","core"], "priority": 10, "visible": true },
+      { "id": "sk3", "name": "Azure", "level": "intermediate", "keywords": ["Functions","Storage"], "tags": ["cloud","target"], "priority": 7, "visible": true },
+      { "id": "sk4", "name": "AI/ML", "level": "intermediate", "keywords": ["TensorFlow","LLMs"], "tags": ["ai","target"], "priority": 8, "visible": true }
+    ],
+    "certifications": [
+      { "id": "c1", "name": "AWS Solutions Architect – Associate", "issuer": "Amazon", "date": "2023-08", "tags": ["cloud"], "priority": 9, "visible": true },
+      { "id": "c2", "name": "AZ-900", "issuer": "Microsoft", "date": "2025-06", "tags": ["cloud","azure"], "priority": 6, "visible": true }
+    ],
+    "experience": [
+      {
+        "id": "exp1",
+        "company": "Mutual of Omaha",
+        "title": "Software Engineer",
+        "location": "Omaha, NE",
+        "employmentType": "full-time",
+        "startDate": "2023-04",
+        "current": true,
+        "summary": "Modernizing insurance platforms with event-driven microservices and serverless.",
+        "bullets": [
+          { "id": "b1", "text": "Built serverless pipelines with AWS Lambda, S3, and SQS", "metrics": "processed 20M+ files/yr", "tags": ["cloud","serverless"], "priority": 10, "visible": true },
+          { "id": "b2", "text": "Implemented idempotent processing & retries", "metrics": "↓ failures 35%", "tags": ["reliability","ops"], "priority": 8, "visible": true },
+          { "id": "b3", "text": "Prototyped LLM-based classification for claims triage", "metrics": "pilot precision 0.86", "tags": ["ai","llm","poc"], "priority": 9, "visible": true }
+        ],
+        "tech": ["AWS","Python","Terraform","PostgreSQL"],
+        "tags": ["cloud","ai","insurance"],
+        "priority": 10,
+        "visible": true
+      }
+    ],
+    "projects": [
+      {
+        "id": "pr1",
+        "name": "Claims AI Triage",
+        "role": "Lead Developer",
+        "summary": "LLM/TensorFlow prototype to classify claims and route to handlers.",
+        "startDate": "2025-02",
+        "endDate": null,
+        "links": ["https://github.com/austrodamus/claims-ai"],
+        "bullets": [
+          { "id": "pb1", "text": "Fine-tuned small LLM on anonymized claim notes", "tags": ["ai","llm"], "priority": 9, "visible": true },
+          { "id": "pb2", "text": "Built inference service behind API Gateway + Lambda", "tags": ["cloud","serverless"], "priority": 8, "visible": true }
+        ],
+        "tech": ["Python","TensorFlow","AWS Lambda","API Gateway"],
+        "tags": ["ai","cloud","serverless"],
+        "priority": 9,
+        "visible": true
+      }
+    ],
+    "education": [
+      { "id": "ed1", "institution": "University of Nebraska", "credential": "B.S. Cybersecurity", "startDate": "2016-08", "endDate": "2020-05", "tags": ["security"], "priority": 6, "visible": true }
+    ],
+    "awards": [],
+    "extras": {
+      "interests": ["Cycling","Jeep trips","DIY"],
+      "volunteering": []
+    }
+  },
+  "views": [
+    {
+      "id": "general",
+      "name": "General ATS",
+      "description": "Balanced view for most applications.",
+      "rules": {
+        "includeSections": ["basics","skills","experience","projects","education","certifications"],
+        "tagFilter": { "any": ["core","cloud","ai"] },
+        "minPriority": 6,
+        "maxItems": { "skills": 8, "experience": 3, "bulletsPerExperience": 4, "projects": 2, "bulletsPerProject": 3, "education": 1, "certifications": 3 }
+      }
+    },
+    {
+      "id": "ai-focus",
+      "name": "AI & Cloud",
+      "description": "Emphasize AI/LLM + serverless.",
+      "rules": {
+        "includeSections": ["basics","skills","experience","projects","certifications"],
+        "tagFilter": { "any": ["ai","llm","serverless"] },
+        "minPriority": 7,
+        "maxItems": { "skills": 6, "experience": 2, "bulletsPerExperience": 3, "projects": 3, "bulletsPerProject": 3, "certifications": 2 }
+      }
+    },
+    {
+      "id": "mgmt",
+      "name": "Leadership/Management",
+      "rules": {
+        "includeSections": ["basics","experience","projects","education"],
+        "tagFilter": { "any": ["leadership","strategy"], "none": ["poc"] },
+        "minPriority": 7,
+        "maxItems": { "experience": 3, "bulletsPerExperience": 3, "projects": 1 }
+      }
+    }
+  ]
+}

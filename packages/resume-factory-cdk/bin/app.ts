@@ -1,9 +1,7 @@
 #!/usr/bin/env node
-import 'source-map-support/register';
-import { App } from 'aws-cdk-lib';
-import { ResumeSiteStack } from '../lib/resume-site-stack';
+import "source-map-support/register";
+import { App } from "aws-cdk-lib";
+import { VueAppStack } from "../lib/ui-stack";
 
 const app = new App();
-new ResumeSiteStack(app, 'ResumeSiteStack', {
-    /* env: { account: process.env.CDK_DEFAULT_ACCOUNT, region: process.env.CDK_DEFAULT_REGION } */
-});
+new VueAppStack(app, "VueAppStack", {});
