@@ -1,46 +1,82 @@
 {
-  "meta": { "version": "1.0.0", "lastUpdated": "2025-09-10T20:15:00Z" },
+  "meta": { "version": "1.1.0", "lastUpdated": "2025-09-23T12:00:00Z" },
   "profile": {
-    "basics": {
+    "header": {
       "name": "Austin Smith",
-      "headline": "Software Engineer • Cloud & AI",
+      "headline": "Software Engineer - 7 Years",
       "location": "Omaha, NE",
-      "summary": "AWS-certified engineer building scalable, event-driven systems and applying AI to real-world problems.",
-      "contacts": [
-        { "type": "email", "value": "austin@example.com" },
-        { "type": "github", "label": "austrodamus", "value": "https://github.com/austrodamus" },
-        { "type": "linkedin", "value": "https://www.linkedin.com/in/austin-smith" }
+      "summary": "Engineer with a talent for designing well-architected solutions that maximize value through architectural fit",
+      "social": [
+        { "type": "email", "value": "austinfosec@gmail.com" },
+        { "type": "github",  "value": "https://github.com/austinesmith" },
+        { "type": "linkedin", "value": "https://www.linkedin.com/in/austinthecloud/" }
       ]
     },
     "skills": [
-      { "id": "sk1", "name": "Python", "level": "expert", "keywords": ["automation","APIs"], "tags": ["core"], "priority": 9, "visible": true },
-      { "id": "sk2", "name": "AWS", "level": "advanced", "keywords": ["Lambda","SQS","S3"], "tags": ["cloud","core"], "priority": 10, "visible": true },
-      { "id": "sk3", "name": "Azure", "level": "intermediate", "keywords": ["Functions","Storage"], "tags": ["cloud","target"], "priority": 7, "visible": true },
-      { "id": "sk4", "name": "AI/ML", "level": "intermediate", "keywords": ["TensorFlow","LLMs"], "tags": ["ai","target"], "priority": 8, "visible": true }
+      { "name": "Amazon Web Services", "level": "expert", "keywords": [ "AWS Console", "Event-Driven Architectures", "AWS Cloud Development Kit", "Serverless Architectures" ], "tags": [ "cloud","core" ], "priority": 10, "visible": true, "id": "sk1" },
+      { "name": "TypeScript", "level": "expert", "keywords": [ "Node", "TypeScript", "JavaScript", "Vue", "Nuxt", "UI Frameworks", "Progressive Web Applications" ], "tags": [ "core" ], "priority": 9, "visible": true, "id": "sk2" },
+      { "name": "Java", "level": "expert", "keywords": [ "Gradle", "Springboot", "Eclipse", "Java Server Pages", "Groovy" ], "tags": [ "core" ], "priority": 9, "visible": true, "id": "sk3" },
+      { "name": "Mulesoft", "level": "expert", "keywords": [ "Mule API Development", "Anypoint Studio" ,"RAML", "Anypoint Platform" ], "tags": [ "core" ], "priority": 9, "visible": true, "id": "sk4" },
+      { "name": "Production Support", "level": "expert", "keywords": [ "Incident Prioritization", "Debugging", "Remediation" ], "tags": [ "cloud","target" ], "priority": 7, "visible": true, "id": "sk5" },
+      { "name": "Dev Ops", "level": "advanced", "keywords": [ "Jenkins", "Github Actions", "Docker", "CI/CD", "Bash" ], "tags": [ "target" ], "priority": 8, "visible": true, "id": "sk6" },
+      { "name": "Python", "level": "intermediate", "keywords": [ "TensorFlow" ], "tags": [ "ai", "target" ], "priority": 8, "visible": true, "id": "sk7" }
     ],
     "certifications": [
-      { "id": "c1", "name": "AWS Solutions Architect – Associate", "issuer": "Amazon", "date": "2023-08", "tags": ["cloud"], "priority": 9, "visible": true },
-      { "id": "c2", "name": "AZ-900", "issuer": "Microsoft", "date": "2025-06", "tags": ["cloud","azure"], "priority": 6, "visible": true }
+      { "name": "AWS Solutions Architect - Associate", "issuer": "Amazon", "date": "2023-08", "tags": ["cloud"], "priority": 9, "visible": true, "id": "c1" },
+      { "name": "AWS Certified Cloud Practitioner", "issuer": "Amazon", "date": "2025-06", "tags": ["cloud"], "priority": 6, "visible": true, "id": "c2" }
     ],
     "experience": [
       {
-        "id": "exp1",
         "company": "Mutual of Omaha",
         "title": "Software Engineer",
         "location": "Omaha, NE",
         "employmentType": "full-time",
-        "startDate": "2023-04",
+        "startDate": "2022-04",
         "current": true,
-        "summary": "Modernizing insurance platforms with event-driven microservices and serverless.",
+        "summary": "Modernization of insurance products and related systems",
         "bullets": [
-          { "id": "b1", "text": "Built serverless pipelines with AWS Lambda, S3, and SQS", "metrics": "processed 20M+ files/yr", "tags": ["cloud","serverless"], "priority": 10, "visible": true },
-          { "id": "b2", "text": "Implemented idempotent processing & retries", "metrics": "↓ failures 35%", "tags": ["reliability","ops"], "priority": 8, "visible": true },
-          { "id": "b3", "text": "Prototyped LLM-based classification for claims triage", "metrics": "pilot precision 0.86", "tags": ["ai","llm","poc"], "priority": 9, "visible": true }
+          { "title": "Product Definition Team", "summary": "Modernization of legacy insurance products to be system-independent and cloud-ready. Built internal tools (including an IDE) to accelerate time to market. Coached teams on adopting the updated platform.", "tags": ["cloud","serverless"], "priority": 10, "visible": true, "id": "b1" },
+          { "title": "Claims Automation Team", "summary": "Creation of systems designed automate all claim steps after intake. Focus on improving time to decision while making sure system is designed for scalability. Resulting in quick integration of more products to our modern claim platform.", "tags": ["reliability","ops"], "priority": 10, "visible": true, "id": "b2"}
         ],
-        "tech": ["AWS","Python","Terraform","PostgreSQL"],
-        "tags": ["cloud","ai","insurance"],
+        "tech": [ "AWS", "Typescript", "Mulesoft" ],
+        "tags": [ "cloud", "ai", "insurance" ],
         "priority": 10,
-        "visible": true
+        "visible": true,
+        "id": "exp1"
+      },
+      {
+        "company": "Diversified Solutions",
+        "title": "Software Engineer",
+        "location": "Omaha, NE",
+        "employmentType": "full-time",
+        "startDate": "2021-09",
+        "endDate": "2022-04",
+        "current": false,
+        "summary": "Modernization of insurance products and related systems",
+        "bullets": [],
+        "tech": [ "AWS", "Typescript", "Mulesoft" ],
+        "tags": [ "cloud", "ai", "insurance" ],
+        "priority": 10,
+        "visible": true,
+        "id": "exp2"
+      },
+      {
+        "company": "Papio Cloud Software",
+        "title": "Software Engineer",
+        "location": "Omaha, NE",
+        "employmentType": "full-time",
+        "startDate": "2021-01",
+        "endDate": "2021-09",
+        "current": false,
+        "summary": "Created tools for developers to increase their productivity and the company web interface",
+        "bullets": [
+          { "title": "Papio Pipelines - Github Marketplace", "summary": "Bringing the power of Jenkins to Github! Run Jenkinsfiles in a fully managed Jenkins instance", "tags": ["cloud","serverless"], "priority": 10, "visible": true, "id": "b1" }
+        ],
+        "tech": [ "AWS", "Typescript", "Mulesoft" ],
+        "tags": [ "cloud", "ai", "insurance" ],
+        "priority": 10,
+        "visible": true,
+        "id": "exp3"
       }
     ],
     "projects": [
@@ -63,12 +99,14 @@
       }
     ],
     "education": [
-      { "id": "ed1", "institution": "University of Nebraska", "credential": "B.S. Cybersecurity", "startDate": "2016-08", "endDate": "2020-05", "tags": ["security"], "priority": 6, "visible": true }
+      { "institution": "University of Nebraska at Omaha", "credential": "Bachelors of Science in Cybersecurity", "startDate": "2014", "endDate": "2018", "tags": ["security"], "priority": 6, "visible": true, "id": "ed1" }
     ],
-    "awards": [],
+    "awards": [
+      { "award": "Union Pacific Cybersecurity Scholarship", "institution": "Union Pacific Railroad",  "date": "2016", "tags": ["awards"], "priority": 6, "visible": true, "id": "aw1" }
+    ],
     "extras": {
-      "interests": ["Cycling","Jeep trips","DIY"],
-      "volunteering": []
+      "interests": [ "Cycling" , "Jeeps/Motorcycles" , "DIY", "Graphic Design" ],
+      "volunteering": ["Seneca Francis House", "EFAC charitable payroll deduction"]
     }
   },
   "views": [

@@ -3,6 +3,7 @@ import { mergeConfig, defineConfig, configDefaults } from 'vitest/config'
 import viteConfig from './vite.config'
 
 export default mergeConfig(
+  // @ts-expect-error - Config type conflict in monorepo setup, works at runtime
   viteConfig,
   defineConfig({
     test: {
